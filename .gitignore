@@ -1,0 +1,10 @@
+# Python sanal ortamı
+.venv/
+__pycache__/
+
+# Telegram özel dosyaları (Kritik!)
+*.session
+*.session-journal
+
+# Hassas bilgiler (Eğer bilgileri ayrı bir .env dosyasında tutarsan)
+.env
